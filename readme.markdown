@@ -6,6 +6,7 @@ implements the [node `require.resolve()` algorithm](https://nodejs.org/api/modul
 [![coverage][codecov-image]][codecov-url]
 [![License][license-image]][license-url]
 [![Downloads][downloads-image]][downloads-url]
+[![Socket Badge][socket-image]][socket-url]
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/10759/badge)](https://bestpractices.coreinfrastructure.org/projects/10759)
 
 [![npm badge][11]][1]
@@ -320,6 +321,8 @@ MIT
 [license-url]: LICENSE
 [downloads-image]: https://img.shields.io/npm/dm/resolve.svg
 [downloads-url]: https://npm-stat.com/charts.html?package=resolve
+[socket-image]: https://badge.socket.dev/npm/package/resolve
+[socket-url]: https://socket.dev/npm/package/resolve
 [codecov-image]: https://codecov.io/gh/browserify/resolve/branch/main/graphs/badge.svg
 [codecov-url]: https://app.codecov.io/gh/browserify/resolve/
 [actions-image]: https://img.shields.io/github/check-runs/browserify/resolve/main
